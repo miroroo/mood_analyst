@@ -1,7 +1,7 @@
 import 'dart:io';
 import 'package:path/path.dart';
 import 'package:sqflite/sqflite.dart';
-import 'package:mood_support_app/core/services/database_servi%D1%81e.dart';
+import 'package:mood_support_app/core/services/database_service.dart';
 
 class DatabaseExportService {
   final SQLiteDatabaseService databaseService;

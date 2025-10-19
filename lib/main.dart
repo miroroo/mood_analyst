@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:mood_support_app/core/services/database_servi%D1%81e.dart';
+import 'package:mood_support_app/core/services/database_service.dart';
 import 'package:mood_support_app/features/mood_tracking/home_screen.dart';
 import 'package:mood_support_app/features/mood_tracking/mood_provider.dart';
 import 'package:provider/provider.dart';
@@ -40,3 +40,5 @@ class MyApp extends StatelessWidget {
     );
   }
 }
+
+

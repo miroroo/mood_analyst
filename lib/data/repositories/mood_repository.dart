@@ -1,4 +1,4 @@
-import 'package:mood_support_app/core/services/database_servi%D1%81e.dart';
+import 'package:mood_support_app/core/services/database_service.dart';
 import '../models/mood_entry.dart';
 
 class MoodRepository {
